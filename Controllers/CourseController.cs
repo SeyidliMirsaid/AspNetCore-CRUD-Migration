@@ -13,9 +13,9 @@ namespace AspNetCore_CRUD_Migration.Controllers
     public class CourseController : ControllerBase
     {
         private readonly EducationDbContext _db;
-        public CourseController(EducationDbContext database)
+        public CourseController(EducationDbContext db)
         {
-            _db = database;
+            _db = db;
         }
 
         [HttpGet]
